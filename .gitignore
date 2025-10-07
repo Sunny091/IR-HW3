@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# 虛擬環境
+.venv/
+venv/
+ENV/
+
+# 資料檔案（太大，不需要版本控制）
+pubmed_220_train.txt
+documents/
+indexes/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
